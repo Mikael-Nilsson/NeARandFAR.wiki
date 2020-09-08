@@ -32,3 +32,24 @@ I am going to need some kind of conversation tree abilities for my NPCs to commu
             - "Just like you are doing now, just more of it"
 
 I'm not sure how the conversation trees will be created, Hopefully I may be able to generate them somehow in the future, but for now the first interesting part will be how to show them on screen in a nice, not too clutttered way. Can't have NPCs yapping away to much, I imagine.
+
+##### Conversations
+For each NPC I'll need to know
+* Which conversation node PC has reached
+* Which relationship level between PC and NPC
+	* I see how the relationship affects what the NPC says
+
+For each conversation node I'll need to know
+* the line
+* the relationship between PC and NPC
+	* I see how available replies are dependent on the relationship
+* How each reply affects the relationship
+
+At the moment I think the easiest way is to place relationship status with all NPCs in localstorage, read it when loading page and 
+
+##### Object types
+As of now I'm seeing 3 types of objects in world:
+
+* NPCs - rats, doves, squirrels. Mostly small animals, maybe deer moving about around Stockholm
+* grafitti - images, and especially text shown on flat surfaces, displaying messages of different kinds. Could be an app in itself :). That might need handling and code for creation of nfts, but that shouldn't be impossible
+* assets - 3D-models of rats talking to you is the dream, but as a first step I see only the speech bubbles pointing to some hole or something.
