@@ -1,0 +1,85 @@
+{
+  "main": {
+    "id": "cc8b21d73dd3b23f",
+    "type": "split",
+    "children": [
+      {
+        "id": "2e324338f596c8c3",
+        "type": "leaf",
+        "active": true,
+        "state": {
+          "type": "markdown",
+          "state": {
+            "file": "Reasonings.md",
+            "mode": "source"
+          }
+        }
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "7667c5201b3bd8e0",
+    "type": "split",
+    "children": [
+      {
+        "id": "1ad643075af47380",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "748fdc3e067637cb",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {}
+            }
+          },
+          {
+            "id": "03215a70408295ed",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": ""
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "17f8d8aa9c89d771",
+    "type": "split",
+    "children": [
+      {
+        "id": "59067f85ff2647e0",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "cf75f511cc10b698",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Reasonings.md"
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "lastOpenFiles": [
+    "Reasonings.md",
+    "Entities.md",
+    "Testing.md",
+    "Stories.md",
+    "Home.md",
+    "conversations.md"
+  ]
+}
